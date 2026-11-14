@@ -89,10 +89,30 @@ Media:
 
 Photographs taken in Bermuda during a workshop for 14-16 year old students for Bermuda Institute of Ocean Sciences (BIOS) MARINE initiative. Picture shows Robo-boat-o next to a reef system, with co-inventors Rodney Staggers Jr. (top) and Aravind Adith PS (bottom)
 
+## Sources (digital twin submodules)
+
+Vehicle twin sources live in
+[Earth-Innovation-Hub/digital-twins](https://github.com/Earth-Innovation-Hub/digital-twins)
+and are linked here as **sparse git submodules** (same upstream repo, different packs):
+
+| path | pack | what it is |
+|---|---|---|
+| [`sources/boat`](sources/boat/otter) | `otter/` | Clearpath Heron ASV twin (Tempe Town Lake production lineage) |
+| [`sources/xudrone`](sources/xudrone/udrone) | `udrone/` | CoRAL aquatic pair: **otter_k** (Heron) + **xudrone** (8″ AUV), Kiwanis world, latch, `/coral` behaviours |
+
+```bash
+git clone --recurse-submodules https://github.com/Earth-Innovation-Hub/CoRAL.git
+# or, after a plain clone:
+./scripts/init-submodules.sh
+```
+
+`init-submodules.sh` runs `git submodule update --init` and applies sparse-checkout
+so each path only materializes its pack (`otter/` or `udrone/`).
+
 ## Digital twin (DeepGIS / OpenUAV)
 
 A Gazebo + PX4 SITL sandbox of the CoRAL boat+AUV team runs as
-[`digital-twin-aquatic`](https://github.com/Earth-Innovation-Hub/digital-twins/tree/main/udrone)
+`digital-twin-aquatic` from [`sources/xudrone/udrone`](sources/xudrone/udrone)
 (Kiwanis Lake, Tempe). Callsigns **otter_k** (Clearpath Heron ASV) and
 **xudrone** (8-inch WTE AUV with four T200s) share a latch under the catamaran.
 DeepGIS tracks both vehicles; the dreams_llm stack plans missions through
@@ -111,6 +131,8 @@ cameras, AprilTag 36h11 on the lake bed.
 |---|---|---|
 | ![otter_k nadir](docs/img/otter_k_nadir.png) | ![xudrone front](docs/img/xudrone_front.png) | ![xudrone nadir](docs/img/xudrone_nadir.png) |
 
-Pack README and install:
-[digital-twins/udrone](https://github.com/Earth-Innovation-Hub/digital-twins/tree/main/udrone).
+Pack README and install: [`sources/xudrone/udrone`](sources/xudrone/udrone)
+(upstream
+[digital-twins/udrone](https://github.com/Earth-Innovation-Hub/digital-twins/tree/main/udrone)).
+Boat-only Tempe twin: [`sources/boat/otter`](sources/boat/otter).
 Live viewers and robot chat: [deepgis.org](https://deepgis.org/label/3d/search/).
