@@ -127,6 +127,14 @@ cameras, AprilTag 36h11 on the lake bed.
 
 *Gazebo Sim desktop for `digital-twin-aquatic`: world `kiwanis_lake`, entities `heron_0` + `xudrone_1`, bed AprilTag (white square).*
 
+![otter_k and xudrone at Kiwanis with QGroundControl](docs/img/kiwanis_qgc_pair.png)
+
+*OpenUAV panel (:40077): yellow Heron (`otter_k`) and free-swimming `xudrone` beside the bed AprilTag; QGC multi-vehicle view on Kiwanis Lake.*
+
+![xudrone nadir and front views of the AprilTag](docs/img/xudrone_tag_views.png)
+
+*xudrone cameras during approach: nadir over the silt bed (left) and forward view with AprilTag 36h11 in frame (right).*
+
 | otter_k nadir camera | xudrone front camera | xudrone nadir camera |
 |---|---|---|
 | ![otter_k nadir](docs/img/otter_k_nadir.png) | ![xudrone front](docs/img/xudrone_front.png) | ![xudrone nadir](docs/img/xudrone_nadir.png) |
