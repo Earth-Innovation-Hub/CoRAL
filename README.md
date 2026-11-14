@@ -88,3 +88,29 @@ Media:
 ![image](https://github.com/user-attachments/assets/468ae12c-2cb1-44f2-b005-1d4e55a65f94)
 
 Photographs taken in Bermuda during a workshop for 14-16 year old students for Bermuda Institute of Ocean Sciences (BIOS) MARINE initiative. Picture shows Robo-boat-o next to a reef system, with co-inventors Rodney Staggers Jr. (top) and Aravind Adith PS (bottom)
+
+## Digital twin (DeepGIS / OpenUAV)
+
+A Gazebo + PX4 SITL sandbox of the CoRAL boat+AUV team runs as
+[`digital-twin-aquatic`](https://github.com/Earth-Innovation-Hub/digital-twins/tree/main/udrone)
+(Kiwanis Lake, Tempe). Callsigns **otter_k** (Clearpath Heron ASV) and
+**xudrone** (8-inch WTE AUV with four T200s) share a latch under the catamaran.
+DeepGIS tracks both vehicles; the dreams_llm stack plans missions through
+`coral_bridge` (natural language to typed behaviours on `/coral`).
+
+Behaviours today: boat `goto` / `survey`, AUV `helix` / `coverage` (3D
+lawnmower) / `approach_tag` (visual approach to an AprilTag — stepping stone
+to cage docking), and latch `dock` attach/detach. Perception: nadir + front
+cameras, AprilTag 36h11 on the lake bed.
+
+![Kiwanis Lake CoRAL twin in Gazebo Sim](docs/img/kiwanis_gazebo.png)
+
+*Gazebo Sim desktop for `digital-twin-aquatic`: world `kiwanis_lake`, entities `heron_0` + `xudrone_1`, bed AprilTag (white square).*
+
+| otter_k nadir camera | xudrone front camera | xudrone nadir camera |
+|---|---|---|
+| ![otter_k nadir](docs/img/otter_k_nadir.png) | ![xudrone front](docs/img/xudrone_front.png) | ![xudrone nadir](docs/img/xudrone_nadir.png) |
+
+Pack README and install:
+[digital-twins/udrone](https://github.com/Earth-Innovation-Hub/digital-twins/tree/main/udrone).
+Live viewers and robot chat: [deepgis.org](https://deepgis.org/label/3d/search/).
