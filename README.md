@@ -64,7 +64,7 @@ Figure 8: Semantic mapping of aquatic features on image this capability, combine
 
 ![image](https://github.com/user-attachments/assets/b4282c31-7f3a-47db-9978-754079f1ae98)
 
-Figure 9: Masters thesis work by collaborator Harish Anand, showing digital twin environments of reef systems, generated using reefs mapped using diver-held cameras and structure from motion algorithms [11]. 
+Figure 9: Masters thesis work by collaborator Harish Anand, showing digital twin environments of reef systems, generated using reefs mapped using diver-held cameras and structure from motion algorithms. [Coordinated Navigation and Localization of an Autonomous Underwater Vehicle Using an Autonomous Surface Vehicle in the OpenUAV Simulation Framework](https://keep.lib.asu.edu/_flysystem/fedora/c7/233928/Anand_asu_0010N_20290.pdf) (MS, Arizona State University, August 2020, PDF). 
 
 
 ![image](https://github.com/user-attachments/assets/250c6b88-11c9-437c-8f26-2f9d2b154b17)
@@ -120,8 +120,9 @@ DeepGIS tracks both vehicles; the dreams_llm stack plans missions through
 
 Behaviours today: boat `goto` / `survey`, AUV `helix` / `coverage` (3D
 lawnmower) / `approach_tag` (visual approach to an AprilTag — stepping stone
-to cage docking), and latch `dock` attach/detach. Perception: nadir + front
-cameras, AprilTag 36h11 on the lake bed.
+to cage docking) / `track` (hold under otter_k on the deck tag, after
+Anand's thesis PDF above), and latch `dock` attach/detach. Perception: nadir,
+front, and upward cameras; AprilTag 36h11 on the lake bed and under the deck.
 
 ![Kiwanis Lake CoRAL twin in Gazebo Sim](docs/img/kiwanis_gazebo.png)
 
