@@ -124,6 +124,17 @@ to cage docking) / `track` (hold under otter_k on the deck tag, after
 Anand's thesis PDF above), and latch `dock` attach/detach. Perception: nadir,
 front, and upward cameras; AprilTag 36h11 on the lake bed and under the deck.
 
+### Demo (muted)
+
+Screen recording of the Kiwanis aquatic twin (Gazebo + OpenUAV / QGC), muted
+H.264/MP4 hosted on DeepGIS static media:
+
+[![CoRAL Kiwanis twin demo poster](docs/img/coral-demo-poster.jpg)](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-muted.mp4)
+
+[Watch the demo (MP4, no audio)](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-muted.mp4)
+· ~4 min · ~28 MB ·
+[poster](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-poster.jpg)
+
 ![Kiwanis Lake CoRAL twin in Gazebo Sim](docs/img/kiwanis_gazebo.png)
 
 *Gazebo Sim desktop for `digital-twin-aquatic`: world `kiwanis_lake`, entities `heron_0` + `xudrone_1`, bed AprilTag (white square).*
