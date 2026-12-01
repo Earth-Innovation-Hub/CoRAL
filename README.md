@@ -118,38 +118,23 @@ A Gazebo + PX4 SITL sandbox of the CoRAL boat+AUV team runs as
 DeepGIS tracks both vehicles; the dreams_llm stack plans missions through
 `coral_bridge` (natural language to typed behaviours on `/coral`).
 
-Behaviours today: boat `goto` / `survey`, AUV `helix` / `coverage` (3D
+Behaviours today: boat `goto` / `survey` / circle, AUV `helix` / `coverage` (3D
 lawnmower) / `approach_tag` (visual approach to an AprilTag — stepping stone
 to cage docking) / `track` (hold under otter_k on the deck tag, after
-Anand's thesis PDF above), and latch `dock` attach/detach. Perception: nadir,
-front, and upward cameras; AprilTag 36h11 on the lake bed and under the deck.
+Anand's thesis PDF above) / hoop search, and latch `dock` attach/detach.
+Perception: nadir, front, and upward cameras; AprilTag 36h11 on the lake bed
+and under the deck.
 
-### Demo (muted)
+![OpenUAV Kiwanis twin with otter_k and xudrone](docs/img/kiwanis-openuav.jpg)
 
-Screen recording of the Kiwanis aquatic twin (Gazebo + OpenUAV / QGC), muted
-H.264/MP4 hosted on DeepGIS static media:
+*OpenUAV LLM panel (`:40077`) over Gazebo Sim, world `kiwanis_lake`, entities
+`heron_0` + `xudrone_1` (1 December 2026).*
 
-[![CoRAL Kiwanis twin demo poster](docs/img/coral-demo-poster.jpg)](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-muted.mp4)
+[![Watch the CoRAL Kiwanis twin demo (muted MP4)](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-poster.jpg)](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-muted.mp4)
 
-[Watch the demo (MP4, no audio)](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-muted.mp4)
-· ~4 min · ~28 MB ·
-[poster](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-poster.jpg)
-
-![Kiwanis Lake CoRAL twin in Gazebo Sim](docs/img/kiwanis_gazebo.png)
-
-*Gazebo Sim desktop for `digital-twin-aquatic`: world `kiwanis_lake`, entities `heron_0` + `xudrone_1`, bed AprilTag (white square).*
-
-![otter_k and xudrone at Kiwanis with QGroundControl](docs/img/kiwanis_qgc_pair.png)
-
-*OpenUAV panel (:40077): yellow Heron (`otter_k`) and free-swimming `xudrone` beside the bed AprilTag; QGC multi-vehicle view on Kiwanis Lake.*
-
-![xudrone nadir and front views of the AprilTag](docs/img/xudrone_tag_views.png)
-
-*xudrone cameras during approach: nadir over the silt bed (left) and forward view with AprilTag 36h11 in frame (right).*
-
-| otter_k nadir camera | xudrone front camera | xudrone nadir camera |
-|---|---|---|
-| ![otter_k nadir](docs/img/otter_k_nadir.png) | ![xudrone front](docs/img/xudrone_front.png) | ![xudrone nadir](docs/img/xudrone_nadir.png) |
+[Demo video (muted MP4)](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-muted.mp4)
+· ~4 min · ~28 MB · hosted on
+[deepgis.org static media](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-muted.mp4)
 
 Pack README and install: [`sources/xudrone/udrone`](sources/xudrone/udrone)
 (upstream
