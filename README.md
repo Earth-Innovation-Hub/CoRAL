@@ -125,10 +125,9 @@ Anand's thesis PDF above) / hoop search, and latch `dock` attach/detach.
 Perception: nadir, front, and upward cameras; AprilTag 36h11 on the lake bed
 and under the deck.
 
-![OpenUAV Kiwanis twin with otter_k and xudrone](docs/img/kiwanis-openuav.jpg)
+![OpenUAV / DeepGIS Kiwanis twin (1 December 2026)](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-poster.jpg)
 
-*OpenUAV LLM panel (`:40077`) over Gazebo Sim, world `kiwanis_lake`, entities
-`heron_0` + `xudrone_1` (1 December 2026).*
+*Latest OpenUAV LLM panel (`:40077`) over the Kiwanis aquatic twin.*
 
 [![Watch the CoRAL Kiwanis twin demo (muted MP4)](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-poster.jpg)](https://deepgis.org/static/deepgis/media/demos/coral-demo-2026-12-01-muted.mp4)
 
