@@ -1,10 +1,10 @@
 [submodule "sources/boat"]
 	path = sources/boat
-	url = https://github.com/Earth-Innovation-Hub/digital-twins.git
+	url = https://github.com/DREAMS-lab/digital-twins.git
 	shallow = true
 	branch = main
 [submodule "sources/xudrone"]
 	path = sources/xudrone
-	url = https://github.com/Earth-Innovation-Hub/digital-twins.git
+	url = https://github.com/DREAMS-lab/digital-twins.git
 	shallow = true
 	branch = main
